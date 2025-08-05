@@ -1,0 +1,72 @@
+# Node.js REST API with JWT Authentication
+
+![Project Banner](https://placehold.co/800x400)
+
+A simple Node.js REST API for user authentication using JWT, built with Express and TypeORM.
+
+## Features
+
+*   User registration
+*   User login with JWT token generation
+*   Protected routes
+*   Password hashing
+*   Middleware for authentication and error handling
+
+## Technologies Used
+
+*   [Node.js](https://nodejs.org/)
+*   [Express](https://expressjs.com/)
+*   [TypeScript](https://www.typescriptlang.org/)
+*   [TypeORM](https://typeorm.io/)
+*   [JWT (JSON Web Token)](https://jwt.io/)
+*   [bcrypt](https://www.npmjs.com/package/bcrypt)
+
+## Getting Started
+
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+
+*   Node.js (v14 or later)
+*   Yarn or npm
+
+### Installation
+
+1.  Clone the repo
+    ```sh
+    git clone https://github.com/your_username/your_project_name.git
+    ```
+2.  Install NPM packages
+    ```sh
+    npm install
+    ```
+    or
+    ```sh
+    yarn install
+    ```
+
+### Running the application
+
+1.  Create a `.env` file in the root of the project and add the following environment variables:
+    ```
+    DB_HOST=localhost
+    DB_PORT=5432
+    DB_USERNAME=your_database_user
+    DB_PASSWORD=your_database_password
+    DB_DATABASE=your_database_name
+    JWT_SECRET=your_jwt_secret
+    ```
+2.  Run the migrations
+    ```sh
+    npm run typeorm migration:run -- -d src/data-source.ts
+    ```
+3.  Start the server
+    ```sh
+    npm run dev
+    ```
+
+## API Endpoints
+
+*   `POST /users` - Register a new user
+*   `POST /login` - Login a user and get a JWT token
+*   `GET /profile` - Get user profile (protected route)
