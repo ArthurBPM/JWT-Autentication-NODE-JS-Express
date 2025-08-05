@@ -15,8 +15,8 @@ AppDataSource.initialize().then(() => {
 
     app.use(errorMiddleware);
 
-    return app.listen(3000, () =>{
-        console.log("rodando")
+    return app.listen(process.env.PORT, () =>{
+        console.log(`Server is running on port ${process.env.PORT}`);
     })
 
 })

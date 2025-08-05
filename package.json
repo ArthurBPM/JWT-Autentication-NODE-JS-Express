@@ -3,10 +3,14 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "build": "node ./src/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon --exec ts-node ./src/server.ts",
     "migration-generate": "typeorm-ts-node-commonjs -d ./src/data-source.ts migration:generate -p ./src/migrations/default",
     "migration-run": "typeorm-ts-node-commonjs -d ./src/data-source.ts migration:run"
+  },
+  "engines": {
+    "node": ">=16.0.0"
   },
   "keywords": [],
   "author": "",
